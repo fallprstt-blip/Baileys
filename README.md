@@ -1,7 +1,7 @@
-# <div align='center'>Baileys - Typescript/Javascript WhatsApp Or Telegram Web API XuRzzOffc</div>
+# <div align='center'>Baileys - Typescript/Javascript WhatsApp Or Telegram Web API OxaaNotDev</div>
 
 <p align="center">
-  <img src="https://cdn.phototourl.com/anon/2026-12-24-4d10e78d-3e38-4b88-b519-3b2e367a0ee0.jpg" width="180" alt="XuRzzOffc"/>
+  <img src="https://cdn.phototourl.com/anon/2026-12-24-4d10e78d-3e38-4b88-b519-3b2e367a0ee0.jpg" width="180" alt="OxaaNotDev"/>
 </p>
 
 <div align='center'>
@@ -18,7 +18,7 @@
 
 <div align="center">
 
-# @XuRzzOffc/Baileys
+# @OxaaNotDev/Baileys
 
 A WebSocket-based library for interacting with WhatsApp Web — a fork of
 [Baileys](https://github.com/WhiskeySockets/Baileys) with additional socket layers
@@ -75,7 +75,7 @@ Install from GitHub under the original package name, so existing imports keep wo
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:XuRzzOffc/Baileys"
+    "@whiskeysockets/baileys": "github:OxaaNotDev/Baileys"
   }
 }
 ```
@@ -88,13 +88,13 @@ npm install
 
 ```bash
 # From the npm registry (once published)
-npm install @XuRzzOffc/Baileys
+npm install @OxaaNotDev/Baileys
 
 # Directly from GitHub
-npm install github:XuRzzOffc/Baileys
+npm install github:OxaaNotDev/Baileys
 
 # Pin a branch or commit
-npm install github:XuRzzOffc/Baileys#main
+npm install github:OxaaNotDev/Baileys#main
 ```
 
 If you install under another package name, use that name in your imports.
